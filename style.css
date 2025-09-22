@@ -1,0 +1,14 @@
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.div1 {
+  width: 50%;
+}
+
+.div2 {
+  width: 50%;
+}
